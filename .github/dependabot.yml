@@ -11,6 +11,9 @@ updates:
       # Keep types aligned with the oldest supported Node.js version (20)
       - dependency-name: '@types/node'
         update-types: ['version-update:semver-major']
+      # ts-jest (latest 29.4.15) only supports typescript <7; revisit once it supports v7
+      - dependency-name: typescript
+        update-types: ['version-update:semver-major']
   - package-ecosystem: github-actions
     directory: /
     schedule:
